@@ -33,7 +33,7 @@ const features = [
  
     <>
     {/*Text Section*/}
-    <div className="relative py-10">
+    <div className="relative py-5">
 
       {/* Center Text */}
       <div className="text-center">

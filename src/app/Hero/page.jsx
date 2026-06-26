@@ -15,7 +15,7 @@ export const Hero = () => {
         It is best to start your day with a cup of coffee. Discover the best flavours coffee you will ever have. We provide the best for our customers.
       </p>
 
-      <button className="w-[134px] h-[48px] bg-[#F9C06A] rounded-full mt-5 text-[#1E1E1E] font-bold hover:cursor-pointer">
+      <button className="w-[134px] h-[48px] bg-[#F9C06A] rounded-full mb-20 md:mb-0 mt-5 text-[#1E1E1E] font-bold hover:cursor-pointer">
         Order Now
       </button>
 

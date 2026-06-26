@@ -35,7 +35,7 @@ export default function CoffeeMenu() {
   ];
 
   return (
-    <section className="py-16 px-4">
+    <section className="py-8 px-4">
       
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 justify-items-center">
         {coffees.map((coffee) => (
